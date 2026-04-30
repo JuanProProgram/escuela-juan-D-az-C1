@@ -1,0 +1,68 @@
+{
+  "alumnos": [
+    {
+      "id": "1",
+      "nombre": "Ana",
+      "apellido": "Gomez",
+      "edad": 20,
+      "email": "ana@gmail.com",
+      "comision": "A",
+      "activo": true
+    },
+    {
+      "id": "2",
+      "nombre": "Carlos",
+      "apellido": "Lopez",
+      "edad": 22,
+      "email": "carlos@gmail.com",
+      "comision": "B",
+      "activo": true
+    },
+    {
+      "id": "3",
+      "nombre": "Maria",
+      "apellido": "Fernandez",
+      "edad": 19,
+      "email": "maria@gmail.com",
+      "comision": "A",
+      "activo": false
+    },
+    {
+      "id": "4",
+      "nombre": "Sonia",
+      "apellido": "Rivadeneira",
+      "edad": 54,
+      "email": "sonia@gmail.com",
+      "comision": "A",
+      "activo": true
+    },
+    {
+      "id": "5",
+      "nombre": "Bill",
+      "apellido": "Gates",
+      "edad": 70,
+      "email": "gates@gmail.com",
+      "comision": "A",
+      "activo": true
+    },
+    {
+      "id": "6",
+      "nombre": "James",
+      "apellido": "Bond",
+      "edad": 60,
+      "email": "jamesbond@gmail.com",
+      "comision": "B",
+      "activo": true
+    },
+    {
+      "id": "7",
+      "nombre": "Peter",
+      "apellido": "Parker",
+      "edad": 30,
+      "email": "peterparker@gmail.com",
+      "comision": "B",
+      "activo": true
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
